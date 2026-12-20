@@ -1,0 +1,6 @@
+{
+  "name": "Atelier Physique · Chimie",
+  "description": "Plateforme interactive de physique et de chimie : cours structurés, schémas normalisés, simulations en temps réel, constructeur libre de circuits CC et défis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
